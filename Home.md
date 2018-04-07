@@ -6,7 +6,9 @@ Welcome to the SpareX-cbr-model wiki!
 
 2. Based on the already modeled fields provided, is this sufficient to build a case based retrieval engine. If so, should we consider populating the table with demo information and running calculations for similarity based comparison to find the best suited case for a particular query.
 
-3. This deals with the second part of the project in which we have to register a users query results and notify the user of possible availability via SMS. In doing this, should this be done automatically or have the user signup to this feature??
+3. Based on your recommendation, using MYCBR to model the similarity calculation between each case base; What is the similarity value all about?? I thought our search is strictly based on User input and nothing more. 
+
+4. This deals with the second part of the project in which we have to register a users query results and notify the user of possible availability via SMS. In doing this, should this be done automatically or have the user signup to this feature??
 
 Should we also save each query placed by the user so that we can in future, provide reports of what users search the most(this could be some sort of information gathering from the very start since in future, we could look at case adaptation and retention even)
 
