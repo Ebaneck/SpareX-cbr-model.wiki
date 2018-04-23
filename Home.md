@@ -7,12 +7,32 @@ Welcome to the SpareX-cbr-model wiki!
 Possible solution: My proposal was to model images as strings with a field named Links(as in screenshots)
 </h3>
 
-2. Based on the already modeled fields provided, is this sufficient to build a case based retrieval engine. If so, should we consider populating the table with demo information and running calculations for similarity based comparison to find the best suited case for a particular query.
-i.Based on your experience(Madame), what is the best model for defining the SMF in MyCBR
+2. Based on the already modeled fields provided, is this sufficient to build a case based retrieval engine. If So, should We consider populating the table with demo information and running calculations for similarity based comparison to find the best suited case for a particular query.
 
-3. Based on your recommendation, using MYCBR to model the similarity calculation between each case base; What is the similarity value all about?? What is the best way to define this value for each attribute(e.g Spare part Model). 
+<img src="https://github.com/Ebaneck/SpareX-cbr-model/blob/master/screenshots/SMF%20definition.png?raw=true" />
 
-4. This deals with the second part of the project in which we have to register a users query results and notify the user of possible availability via SMS. In doing this, which looks practical from user stand point; process is done automatically or have the users signup to this feature??
+<br>
+<br>
+
+
+#We have gone ahead to do some simulations with test data. We are sharing it here so that You can make suggestions based on the existing. 
+<img src="https://github.com/Ebaneck/SpareX-cbr-model/blob/master/screenshots/query.png?raw=true" />
+
+<br>
+
+
+
+'We want to be clear about the definition of the Similarity Function and it's application so'
+
+i. Madame, what is the best model for defining the similarity function (SMF) in MyCBR? And how strict should We consider this value in the design of the application. We have gone ahead to design and implement similarity case based search using MyCBR API and need help in defining what is considered a proper search result.
+
+
+<img src="https://github.com/Ebaneck/SpareX-cbr-model/blob/master/screenshots/sample%20query.png?raw=true" />
+
+
+3. Finally, can you clarify Your position on search categorization because We have a working model and think We can enhance it more.
+
+<img src="https://github.com/Ebaneck/SpareX-cbr-model/blob/master/screenshots/filter%20page.png?raw=true" />
 
 <h3>Shallow thoughts:</h3>
 Should we also save each query placed by the user so that we can in future, provide reports of what users search the most(this could be some sort of information gathering from the very start since in future, we could look at case adaptation and retention even).
